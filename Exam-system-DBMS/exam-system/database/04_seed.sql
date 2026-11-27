@@ -4,8 +4,8 @@ USE exam_system;
 INSERT INTO departments (dept_name) VALUES ('Computer Science'),('Electronics');
 
 INSERT INTO users (email,password_hash,role) VALUES
-('prof.kapoor@college.edu','pbkdf2:sha256:1000000$SyEsda0jBrRhMOEO$e2c9e1c0c21096786ff4734150a8f8ef5c07d2f75a6c5928d85e4a01b9df679e','teacher'),
 ('prof.rao@college.edu','pbkdf2:sha256:1000000$SyEsda0jBrRhMOEO$e2c9e1c0c21096786ff4734150a8f8ef5c07d2f75a6c5928d85e4a01b9df679e','teacher'),
+('prof.kapoor@college.edu','pbkdf2:sha256:1000000$SyEsda0jBrRhMOEO$e2c9e1c0c21096786ff4734150a8f8ef5c07d2f75a6c5928d85e4a01b9df679e','teacher'),
 ('aarav.sharma@college.edu','pbkdf2:sha256:1000000$SyEsda0jBrRhMOEO$e2c9e1c0c21096786ff4734150a8f8ef5c07d2f75a6c5928d85e4a01b9df679e','student'),
 ('diya.verma@college.edu','pbkdf2:sha256:1000000$SyEsda0jBrRhMOEO$e2c9e1c0c21096786ff4734150a8f8ef5c07d2f75a6c5928d85e4a01b9df679e','student'),
 ('rohan.mehta@college.edu','pbkdf2:sha256:1000000$SyEsda0jBrRhMOEO$e2c9e1c0c21096786ff4734150a8f8ef5c07d2f75a6c5928d85e4a01b9df679e','student'),

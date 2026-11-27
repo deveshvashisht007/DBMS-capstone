@@ -51,8 +51,8 @@ npm run dev             # opens http://localhost:5173
 
 | Role | Email |
 |---|---|
+
 | Teacher | prof.kapoor@college.edu (DBMS, OS) |
-| Teacher | prof.rao@college.edu (Data Structures, Networks) |
 | Student | aarav.sharma@college.edu (and 7 more students) |
 
 Two exams are open for taking: *DBMS Mid-Semester Exam* and *Networks Quiz 1*. Past exams already have results so the rankings and charts are populated.
